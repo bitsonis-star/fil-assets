@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG Tiny 1.2//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11-tiny.dtd">
+<svg version="1.2" baseProfile="tiny-ps"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 500 500"
+  width="500" height="500">
+  <title>FiL</title>
+
+  <!-- Background circle - teal brand colour -->
+  <circle cx="250" cy="250" r="250" fill="#0d7a6b"/>
+
+  <!-- F -->
+  <rect x="130" y="145" width="28" height="210" fill="#ffffff"/>
+  <rect x="130" y="145" width="110" height="28" fill="#ffffff"/>
+  <rect x="130" y="232" width="90"  height="26" fill="#ffffff"/>
+
+  <!-- i dot -->
+  <circle cx="304" cy="160" r="20" fill="#5db8ac"/>
+  <!-- i stem -->
+  <rect x="290" y="196" width="28" height="159" fill="#ffffff"/>
+
+  <!-- L -->
+  <rect x="356" y="145" width="28" height="210" fill="#ffffff"/>
+  <rect x="356" y="327" width="94" height="28" fill="#ffffff"/>
+
+</svg>
